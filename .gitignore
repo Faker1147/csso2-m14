@@ -1,0 +1,12 @@
+# Local OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp
+.vscode/
+.idea/
+
+# Game runtime files accidentally copied from csso/custom
+sound/sound.cache
+*.cache

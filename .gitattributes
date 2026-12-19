@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.txt -text
+*.svg text eol=lf
+*.md text eol=lf
+*.png binary
+*.zip binary
